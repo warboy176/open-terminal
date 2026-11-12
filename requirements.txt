@@ -1,0 +1,4 @@
+textual>=8.2.8
+yfinance>=1.8.0
+ccxt>=4.5.64
+feedparser>=6.0.14
