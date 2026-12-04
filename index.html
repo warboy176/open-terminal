@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>open-terminal — A free market terminal in one screen: live stocks, live…</title>
+<meta name="description" content="A free market terminal in one screen: live stocks, live crypto and live headlines, refreshing itself. No account, no API key. Display only, not advice.">
+<link rel="canonical" href="https://warboy176.github.io/open-terminal/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="warboy176">
+<meta name="keywords" content="cryptocurrency, finance, financial-news, market-data, python, stock-market, terminal-ui, textual">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="warboy176 projects">
+<meta property="og:title" content="open-terminal — A free market terminal in one screen: live stocks, live…">
+<meta property="og:description" content="A free market terminal in one screen: live stocks, live crypto and live headlines, refreshing itself. No account, no API key. Display only, not advice.">
+<meta property="og:url" content="https://warboy176.github.io/open-terminal/">
+<meta property="og:image" content="https://warboy176.github.io/open-terminal/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="open-terminal — A free market terminal in one screen: live stocks, live…">
+<meta name="twitter:description" content="A free market terminal in one screen: live stocks, live crypto and live headlines, refreshing itself. No account, no API key. Display only, not advice.">
+<meta name="twitter:image" content="https://warboy176.github.io/open-terminal/cover.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "open-terminal", "description": "A free market terminal in one screen: live stocks, live crypto and live headlines, refreshing itself. No account, no API key. Display only, not advice.", "url": "https://warboy176.github.io/open-terminal/", "codeRepository": "https://github.com/warboy176/open-terminal", "author": {"@type": "Person", "name": "warboy176", "url": "https://github.com/warboy176"}, "keywords": "cryptocurrency, finance, financial-news, market-data, python, stock-market, terminal-ui, textual", "image": "https://warboy176.github.io/open-terminal/cover.png"}</script>
+<style>:root{--bg:#fbfbfa;--fg:#1d2125;--muted:#5b636b;--line:#e3e5e8;--card:#ffffff;--accent:#1f6f5c;--code:#f2f3f4}
+@media (prefers-color-scheme: dark){:root{--bg:#121416;--fg:#e6e8ea;--muted:#a2a9b0;--line:#2a2f34;--card:#1a1d20;--accent:#6fd3b8;--code:#1e2226}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.top nav{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.top nav a{text-decoration:none}
+.top nav span{color:var(--muted);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 10px}
+.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.readme{margin-top:26px;border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.readme img{max-width:100%;height:auto}
+.readme h2{margin-top:2em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+.readme pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.45}
+.readme code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em}.readme pre code{padding:0;background:none}
+.readme table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.readme th,.readme td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.readme blockquote{margin:0;padding:0 14px;border-left:4px solid var(--line);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 16px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{margin:0 6px}</style>
+</head>
+<body>
+<header class="top"><nav><a href="https://warboy176.github.io/">warboy176</a> <span>/ open-terminal</span></nav><a class="btn" href="https://github.com/warboy176/open-terminal">GitHub</a></header>
+<main>
+<section class="hero">
+<h1>open-terminal</h1>
+<p class="lede">A free market terminal in one screen: live stocks, live crypto and live headlines, refreshing itself. No account, no API key. Display only, not advice.</p>
+<p><a class="btn primary" href="https://github.com/warboy176/open-terminal">View the source on GitHub</a><a class="btn" href="https://warboy176.github.io/">All warboy176 projects</a></p>
+</section>
+<article class="readme">
+<p><img src="cover.png" alt="open-terminal" width="100%"></p>
+
+<p><strong>A market terminal in one screen. Live stocks, live crypto, live headlines. Free.</strong></p>
+<p>A Bloomberg Terminal runs about $32,000 a year. Most people who want one don't need what that
+money buys — they need prices that move, a watchlist that fits on one screen, and the news next
+to it. That part is free to build, so here it is.</p>
+<p><img alt="open-terminal running" src="screenshot.png"></p>
+<h2>What it does</h2>
+<ul>
+<li><strong>Stocks</strong> — price, daily change and the day's range for a watchlist you set</li>
+<li><strong>Crypto</strong> — the same for crypto pairs, from a public exchange feed</li>
+<li><strong>Headlines</strong> — business and markets news from BBC, CNBC, MarketWatch and CoinDesk, each
+  tagged with its source</li>
+<li><strong>Refreshes itself</strong> every 30 seconds; press <code>r</code> to refresh now, <code>q</code> to quit</li>
+</ul>
+<p>No account. No API key. No sign-up. It runs in your terminal.</p>
+<h2>Run it</h2>
+<pre><code class="language-bash">git clone https://github.com/warboy176/open-terminal
+cd open-terminal
+pip install -r requirements.txt
+python main.py
+</code></pre>
+<p>Needs Python 3.10 or newer and a terminal at least 120 columns wide.</p>
+<h2>Make it yours</h2>
+<p>Everything you'd want to change is in <code>config.py</code>:</p>
+<pre><code class="language-python">STOCKS  = [&quot;SPY&quot;, &quot;QQQ&quot;, &quot;AAPL&quot;, &quot;MSFT&quot;, &quot;NVDA&quot;, ...]
+CRYPTOS = [&quot;BTC/USDT&quot;, &quot;ETH/USDT&quot;, &quot;SOL/USDT&quot;, ...]
+REFRESH_SECONDS = 30
+</code></pre>
+<p>Swap the symbols for your own. Stocks use Yahoo Finance tickers; crypto uses exchange pairs.</p>
+<h2>What it is not</h2>
+<p>It's a display. It does not place trades, connect to a brokerage, hold exchange keys or run
+strategies, and it never will in this version. Nothing on the screen is advice.</p>
+<h2>The honest limits</h2>
+<ul>
+<li><strong>Free data is not exchange-grade.</strong> Stock prices come from Yahoo Finance through <code>yfinance</code>,
+  which is unofficial and can be delayed. Fine for watching, not for timing a trade.</li>
+<li><strong>Free endpoints rate-limit.</strong> Don't drop <code>REFRESH_SECONDS</code> much below 15, or you'll start
+  seeing symbols marked <em>unavailable</em>.</li>
+<li><strong>It is a fraction of a real terminal.</strong> No order book, no fundamentals, no analytics. If you
+  need those, you need the $32,000 product. Most people don't.</li>
+</ul>
+<h2>Built with</h2>
+<p><a href="https://github.com/Textualize/textual">Textual</a> for the interface,
+<a href="https://github.com/ranaroussi/yfinance">yfinance</a> for stocks,
+<a href="https://github.com/ccxt/ccxt">ccxt</a> for crypto and
+<a href="https://github.com/kurtmckee/feedparser">feedparser</a> for news.</p>
+<hr>
+<p>Built by Warboy. Free, and it stays free.</p>
+</article>
+</main>
+<footer><a href="https://github.com/warboy176/open-terminal">warboy176/open-terminal on GitHub</a>&middot;<a href="https://warboy176.github.io/">All projects</a>&middot;<a href="https://github.com/warboy176">GitHub profile</a></footer>
+</body>
+</html>
